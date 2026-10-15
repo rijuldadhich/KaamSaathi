@@ -1,0 +1,3 @@
+# Agent prompt — Claude design refiner
+
+Read `PROJECT.md`, `FEATURES.md`, `DESIGN_SYSTEM.md` and `.agents/skills/inclusive-mobile-ux/SKILL.md`. Review the Stitch screenshots/export. Refine the existing direction rather than starting over. Make the Work Promise Card distinctive and easy to scan, make wages/payment terms prominent, reduce cognitive load for users unfamiliar with apps, and ensure voice states have a text fallback. Return refined artifacts/screenshots if supported and concise implementation notes (colour tokens, typography, spacing, reusable components and interaction states). No extra features, no backend, no lengthy report. One pass only, max 12 minutes.

@@ -1,0 +1,23 @@
+# File index
+
+- `README.md` — KaamSaathi — Hackathon Build Kit
+- `PROJECT.md` — Project brief — KaamSaathi
+- `FEATURES.md` — Features and scope lock
+- `AGENTS.md` — Agent operating rules — read before doing work
+- `PROJECT_PROGRESS.md` — Project progress — update this during the hackathon
+- `ROADMAP_3_HOURS.md` — Three-hour execution roadmap (180 minutes)
+- `DESIGN_SYSTEM.md` — KaamSaathi design system
+- `VOICE_ASSISTANT.md` — Saathi — voice helper specification
+- `DATA_AND_STATE.md` — Mock data and state contract
+- `TEST_CHECKLIST.md` — Definition of done — manual test checklist
+- `DEMO_SCRIPT.md` — 60–90 second live demo script
+- `docs/agents/STITCH_DESIGN_AGENT.md` — Agent prompt — Stitch design generator
+- `docs/agents/CLAUDE_DESIGN_REFINER.md` — Agent prompt — Claude design refiner
+- `docs/agents/ANTIGRAVITY_IMPLEMENTER.md` — Agent prompt — Antigravity main implementer
+- `docs/agents/CLAUDE_REVIEWER.md` — Agent prompt — Claude read-only product reviewer
+- `docs/agents/ANTIGRAVITY_FIXER.md` — Agent prompt — Antigravity final fixer
+- `docs/agents/TRAE_BACKUP.md` — Agent prompt — Trae emergency backup
+- `.agents/skills/inclusive-mobile-ux/SKILL.md` — Skill: Inclusive mobile UX for low digital literacy
+- `.agents/skills/voice-assistant/SKILL.md` — Skill: Voice helper MVP
+- `.agents/skills/frontend-demo/SKILL.md` — Skill: Frontend hackathon prototype
+- `.agents/skills/trust-and-safety/SKILL.md` — Skill: Trust, job safety and accurate claims
