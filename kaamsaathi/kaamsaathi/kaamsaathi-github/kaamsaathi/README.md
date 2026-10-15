@@ -27,10 +27,4 @@ Single-file website (no build step, no dependencies).
    git push -u origin main
 3. Optional hosting: repo Settings > Pages > Deploy from branch > main > / (root).
 
-## Works differently outside Claude
-- Saathi's AI fallback and automatic translation of text not yet translated into
-  Gujarati, Tamil, Telugu, Bengali, Kannada and Punjabi only work on the Claude-hosted version.
-  Elsewhere those words show in English. English, Hindi and Marathi are hand-translated
-  (scheme eligibility/steps text is English until translated).
-- Uploaded documents and videos are not saved after a reload.
-- Employer phone number and helpline are placeholders.
+
